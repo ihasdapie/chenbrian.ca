@@ -15,7 +15,6 @@ My primary interests are in robotics, machine learning, distributed systems, opt
 In short, I aim to build _useful_ things that 1) work, 2) work well, and 3) work well together.
 
 Some work related things I have done include:
-- Being the first engineer at a startup @ [kortex](https://www.kortex.co/) (now [eden.so](https://eden.so/))
 - Upside-down reinforcement learning @ [TISL](https://tisl.cs.utoronto.ca/), co-supervised by NVIDIA research
 - Autoscaling, production engineering, and memory optimization @ [Uber](https://www.uber.com/en-US/blog/engineering/)
 - [ROS](https://www.ros.org/) for the NASA [VIPER](https://www.nasa.gov/viper) lunar rover @ [Open Robotics](https://openrobotics.org/) (now Alphabet)
