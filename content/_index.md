@@ -11,16 +11,14 @@ website_carbon: false
 [brianchen.chen (at) alumni.utoronto.ca] / [[github](https://github.com/ihasdapie)] / [[google scholar](https://scholar.google.com/citations?hl=en&user=1fvqKyoAAAAJ)] / [[linkedin](https://www.linkedin.com/in/brianchen28914/)]
 
 
-
 Right now I'm trying to teach autopilot to FSD good @ [Tesla AI](https://www.tesla.com/ai).
 
-- [new ho king #N12](https://newhokingon.com/rice-noodles-with-beef-and-vegetables/) to an [Engineering Science](https://engsci.utoronto.ca/) degree at the University of Toronto
+- transforming [new ho king #N12](https://newhokingon.com/rice-noodles-with-beef-and-vegetables/) to an [Engineering Science](https://engsci.utoronto.ca/) degree at the University of Toronto
 - Upside-down reinforcement learning @ [TISL](https://tisl.cs.utoronto.ca/), co-supervised by NVIDIA research
 - Infra @ [Uber](https://www.uber.com/en-US/blog/engineering/)
 - [ROS](https://www.ros.org/) for the NASA [VIPER](https://www.nasa.gov/viper) lunar rover @ [Open Robotics](https://openrobotics.org/) (now Alphabet)
 - [Memristor](https://en.wikipedia.org/wiki/Memristor) ML Acceleration @ [ISML](https://www.eecg.utoronto.ca/~roman/)
 - Autonomous vehicles @ [aUToronto](https://www.autodrive.utoronto.ca/)
-- Being the first engineer at a startup @ [kortex](https://www.kortex.co/) (now [eden.so](https://eden.so/))
 - [discoverparks.ca](https://www.discoverparks.ca/)
 - badminton :)
 
